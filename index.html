@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected projects, experiments and practical tools built by Yash.">
+  <meta name="theme-color" content="#fbfaf8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>Yash — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Yash, home"><span class="brand-mark">y.</span><span>Yash</span></a>
+      <div class="nav-links">
+        <a class="nav-link is-current" href="index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="more-projects.html">More Projects</a>
+        <a class="nav-github" href="https://github.com/YashAkYT" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Developer · maker of practical tools</p>
+          <h1 id="intro-title">Hi, I'm <em>Yash.</em></h1>
+          <div class="intro-copy">
+            <p>I enjoy building software, experimenting with programming languages and creating practical tools that solve real problems.</p>
+            <p>Here you'll find some of my projects, experiments and things I've built along the way.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#featured-projects">Explore my projects <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="https://github.com/YashAkYT" target="_blank" rel="noopener noreferrer">Visit GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-showcase" aria-label="A preview of selected projects">
+          <div class="showcase-glow" aria-hidden="true"></div>
+          <figure class="showcase-window showcase-josaa image-visual">
+            <div class="window-chrome"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>JOSAA 2025 · Data Viewer</span></div>
+            <img src="josaa-2025-college-admission-viewer.webp" alt="The JOSAA viewer showing admission filters and college rank results" fetchpriority="high">
+            <button class="expand-preview" type="button" data-preview-title="JOSAA 2025 College Admission Data Viewer" aria-label="Expand JOSAA viewer screenshot">⤢</button>
+          </figure>
+          <div class="showcase-note note-pdf"><span class="note-icon note-icon-blue" aria-hidden="true">↗</span><span><strong>AI PDF Filler</strong><small>Fill a template. Preview as you go.</small></span></div>
+          <div class="showcase-note note-code"><span class="note-icon note-icon-peach" aria-hidden="true">&gt;_</span><span><strong>PowerShell Code Runner</strong><small><code>run hello.cpp</code></small></span></div>
+          <span class="showcase-caption">Useful things, made to work.</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#featured-projects" aria-label="Scroll to featured projects"><span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="projects-section section-wrap" id="featured-projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow section-kicker">Selected work</p>
+          <h2 id="projects-title">A few things I've built<span class="heading-period">.</span></h2>
+        </div>
+        <a class="text-link section-more-link" href="more-projects.html">More projects <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-card-josaa">
+          <div class="project-visual image-visual">
+            <img src="josaa-2025-college-admission-viewer.webp" alt="JOSAA 2025 viewer with college and rank filters and a results table" loading="lazy">
+            <button class="expand-preview" type="button" data-preview-title="JOSAA 2025 College Admission Data Viewer" aria-label="Expand JOSAA viewer screenshot">⤢</button>
+            <a class="visual-corner-label" href="https://YashAkYT.github.io/josaa-2025-college-admission-viewer" target="_blank" rel="noopener noreferrer">Live tool <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="project-body">
+            <div class="project-title-row"><span class="project-index">01</span><h3>JOSAA 2025 College Admission Data Viewer</h3></div>
+            <p class="project-description">Brings opening and closing ranks from all counselling rounds into one table. Filters for colleges, branches, seat categories and rank ranges make the 2025 admission data easier to browse.</p>
+            <ul class="tag-list" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>JSON</li></ul>
+            <div class="project-links">
+              <a class="button button-dark button-small" href="https://YashAkYT.github.io/josaa-2025-college-admission-viewer" target="_blank" rel="noopener noreferrer">Open live project <span aria-hidden="true">↗</span></a>
+              <a class="source-link" href="https://github.com/YashAkYT/josaa-2025-college-admission-viewer" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card project-card-pdf">
+          <div class="project-visual image-visual image-carousel" data-carousel="ai-pdf">
+            <img src="ai-pdf-filler-2.webp" alt="AI PDF Filler editor with editable fields and a live document preview" loading="lazy" data-carousel-image>
+            <div class="carousel-controls" aria-label="AI PDF Filler preview images">
+              <button type="button" data-carousel-step="-1" aria-label="Show previous AI PDF Filler screenshot">←</button>
+              <span data-carousel-count aria-live="polite">1 / 2</span>
+              <button type="button" data-carousel-step="1" aria-label="Show next AI PDF Filler screenshot">→</button>
+            </div>
+            <button class="expand-preview" type="button" data-preview-title="AI PDF Filler" aria-label="Expand AI PDF Filler editor screenshot">⤢</button>
+            <a class="visual-corner-label" href="https://YashAkYT.github.io/ai-pdf-filler/" target="_blank" rel="noopener noreferrer">Live tool <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="project-body">
+            <div class="project-title-row"><span class="project-index">02</span><h3>AI PDF Filler</h3></div>
+            <p class="project-description">Turns an AI-generated HTML template into editable fields with a live document preview. Fill a template in the browser, save the data locally, then print or save the result as a PDF.</p>
+            <p class="project-disclosure">The source document is turned into an HTML template separately with an AI chat; the editor itself doesn't read arbitrary PDFs. <span>Developed with AI assistance.</span></p>
+            <ul class="tag-list" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project-links">
+              <a class="button button-dark button-small" href="https://YashAkYT.github.io/ai-pdf-filler/" target="_blank" rel="noopener noreferrer">Open live project <span aria-hidden="true">↗</span></a>
+              <a class="source-link" href="https://github.com/YashAkYT/ai-pdf-filler" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card project-card-cli">
+          <div class="project-visual code-visual" role="img" aria-label="Example PowerShell command for running a C++ file">
+            <div class="terminal-top"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>PowerShell · example command</span></div>
+            <div class="terminal-content"><span class="terminal-prompt">PS &gt;</span> <span>run hello.cpp --compiler msvc</span><span class="terminal-cursor" aria-hidden="true"></span></div>
+            <div class="terminal-caption">Dispatches source files to the matching runner</div>
+            <span class="visual-corner-label">CLI preview</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title-row"><span class="project-index">03</span><h3>PowerShell Code Runner</h3></div>
+            <p class="project-description">Adds a PowerShell <code>run &lt;file&gt;</code> command for C/C++, Java/Kotlin, Go, Rust, C#, Python, JavaScript and Lua. It uses language-specific runners, caches compiled output in <code>.out</code>, and runs programs in the current terminal.</p>
+            <ul class="tag-list" aria-label="Technologies"><li>PowerShell</li><li>MinGW</li><li>MSVC</li></ul>
+            <div class="project-links">
+              <a class="button button-dark button-small" href="https://github.com/YashAkYT/PowerShell-Code-Runner" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card project-card-python">
+          <div class="project-visual code-visual python-visual" role="img" aria-label="Command-line menu from the Python File Encryptor">
+            <div class="terminal-top"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>File Encryptor · command-line menu</span></div>
+            <div class="python-menu">
+              <span class="python-menu-title">Choose an action</span>
+              <span><b>1</b> Encrypt a file / folder</span>
+              <span><b>2</b> Decrypt a file / folder</span>
+              <span><b>3</b> Exit</span>
+              <span class="python-caret">Enter your choice: <i aria-hidden="true"></i></span>
+            </div>
+            <span class="visual-corner-label">CLI preview</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title-row"><span class="project-index">04</span><h3>File Encryptor (Python)</h3></div>
+            <p class="project-description">A command-line tool to encrypt and decrypt files or folders. Folder mode can package files as a ZIP or encrypt them individually while keeping the folder structure.</p>
+            <ul class="tag-list" aria-label="Technologies"><li>Python</li><li>cryptography</li><li>Fernet</li></ul>
+            <div class="project-links">
+              <a class="button button-dark button-small" href="https://github.com/YashAkYT/File-Encryptor-Python" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="more-band" aria-labelledby="more-title">
+      <div class="more-band-inner">
+        <div><p class="eyebrow">Keep looking around</p><h2 id="more-title">There’s more on GitHub.</h2><p>Browse the rest of my public repositories on a separate page.</p></div>
+        <a class="button button-light" href="more-projects.html">More Projects <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">y.</span><span>Yash</span></a><p>Projects, experiments and practical tools.</p><a class="footer-link" href="https://github.com/YashAkYT" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+  </footer>
+
+  <dialog class="preview-dialog" id="preview-dialog" aria-labelledby="preview-dialog-caption">
+    <div class="preview-dialog-shell">
+      <div class="preview-dialog-toolbar">
+        <p id="preview-dialog-caption">Project preview</p>
+        <button id="preview-dialog-close" class="dialog-close" type="button" aria-label="Close expanded preview">Close <span aria-hidden="true">×</span></button>
+      </div>
+      <div class="preview-dialog-stage">
+        <button id="preview-dialog-previous" class="dialog-step" type="button" aria-label="Previous preview image" hidden>←</button>
+        <img id="preview-dialog-image" alt="">
+        <button id="preview-dialog-next" class="dialog-step" type="button" aria-label="Next preview image" hidden>→</button>
+      </div>
+    </div>
+  </dialog>
+  <script src="site.js" defer></script>
+</body>
+</html>

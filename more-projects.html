@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse Yash's public GitHub repositories and projects.">
+  <meta name="theme-color" content="#fbfaf8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>More Projects — Yash</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="more-projects.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Yash, home"><span class="brand-mark">y.</span><span>Yash</span></a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link is-current" href="more-projects.html" aria-current="page">More Projects</a>
+        <a class="nav-github" href="https://github.com/YashAkYT" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="repositories-page">
+    <section class="repositories-intro">
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> From GitHub</p>
+      <h1>More projects<span class="heading-period">.</span></h1>
+      <p>Public repositories from my GitHub profile, loaded when you visit this page.</p>
+    </section>
+
+    <section class="repositories-section" aria-label="Public GitHub repositories">
+      <p id="repo-status" class="repo-status" role="status" aria-live="polite">Loading public repositories…</p>
+      <a id="repo-fallback" class="repo-fallback" href="https://github.com/YashAkYT?tab=repositories" target="_blank" rel="noopener noreferrer">Open my repositories on GitHub <span aria-hidden="true">↗</span></a>
+      <div id="repo-grid" class="repo-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer repositories-footer">
+    <div class="footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">y.</span><span>Yash</span></a><a class="footer-link" href="https://github.com/YashAkYT?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories <span aria-hidden="true">↗</span></a></div>
+  </footer>
+</body>
+</html>
